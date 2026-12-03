@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private data
+archives/
+logs/
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+oauth_tokens/
+
+# Temporary files
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# SQLite journals and sidecars
+*-wal
+*-shm
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
